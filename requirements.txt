@@ -4,3 +4,6 @@ matplotlib
 numpy
 joblib
 xgboost
+lightgbm
+catboost
+scikit-learn==1.4.2
